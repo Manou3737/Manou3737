@@ -1,16 +1,61 @@
-## Hi there 👋
 
-<!--
-**Manou3737/Manou3737** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Manoucheka PLAISIMOND 👋
 
-Here are some ideas to get you started:
+### Cybersecurity | Application Security | Networking | Full-Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Cybersecurity-focused developer with a background in electronics engineering, networking, and software development.
+
+I build secure applications and explore practical cybersecurity techniques, with a focus on application security, access control, vulnerability management, and secure infrastructure.
+
+## 🎓 Certifications
+
+- **Cisco Certified Network Associate (CCNA)**
+- **CompTIA Cybersecurity Analyst (CySA+)**
+
+Both certifications have been earned and are verifiable through Credly.
+
+## 🛡️ Core Skills
+
+- **Cybersecurity:** Security monitoring fundamentals, vulnerability assessment, access control, secure coding
+- **Application Security:** OWASP security principles, authentication, authorization, RBAC, data protection
+- **Networking:** TCP/IP, routing, switching, network troubleshooting
+- **Backend:** Python, Django, Django REST Framework
+- **Frontend:** React, TypeScript, JavaScript
+- **Databases:** PostgreSQL, SQL
+- **DevSecOps:** Docker, Git, CI/CD, automated testing, security scanning
+
+## 🚀 Featured Projects
+
+### 1. Secure HR Platform
+
+A full-stack HR management platform designed with security and data protection as core requirements.
+
+**Technical highlights:**
+- Django REST Framework backend and React/TypeScript frontend
+- JWT authentication and role-based access control
+- Department-level data isolation
+- Encrypted bank account information
+- Secure HR document lifecycle and antivirus scanning with ClamAV
+- Recruitment and employee onboarding workflows
+- Security-focused tests and API documentation
+
+Repository: [secure-hr-platform](https://github.com/Manou3737/secure-hr-platform)
+
+### 2. Profiles REST API
+
+A Python/Django REST API project focused on backend development, API design, and security-oriented engineering.
+
+Repository: [profiles-rest-api](https://github.com/Manou3737/profiles-rest-api)
+
+## 🎯 Professional Interests
+
+- Cybersecurity Analysis
+- Application Security (AppSec)
+- Security Operations (SOC)
+- Network Security
+- DevSecOps
+- Secure Full-Stack Development
+
+## 📫 Connect With Me
+
+- GitHub: [@Manou3737](https://github.com/Manou3737)
