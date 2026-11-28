@@ -9,11 +9,14 @@ I build secure applications and explore practical cybersecurity techniques, with
 
 ## 🎓 Certifications
 
-- **Cisco Certified Network Associate (CCNA)**
-- **CompTIA Cybersecurity Analyst (CySA+)**
-
-Both certifications have been earned and are verifiable through Credly.
-
+<p>
+  <a href="https://www.credly.com/go/UvmAfR2IrAlgym5OSCPFAg">
+    <img src="https://img.shields.io/badge/Cisco-CCNA-blue?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA" />
+  </a>
+  <a href="https://www.credly.com/go/gCBQMH6avxXnyE4dtHZYFQ">
+    <img src="https://img.shields.io/badge/CompTIA-CySA%2B-red?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA CySA+" />
+  </a>
+</p>
 ## 🛡️ Core Skills
 
 - **Cybersecurity:** Security monitoring fundamentals, vulnerability assessment, access control, secure coding
