@@ -6,17 +6,18 @@
 Cybersecurity-focused developer with a background in electronics engineering, networking, and software development.
 
 I build secure applications and explore practical cybersecurity techniques, with a focus on application security, access control, vulnerability management, and secure infrastructure.
-
 ## 🎓 Certifications
 
 <p>
-  <a href="https://www.credly.com/go/UvmAfR2IrAlgym5OSCPFAg">
+  <a href="https://www.credly.com/go/gCBQMH6avxXnyE4dtHZYFQ">
     <img src="https://img.shields.io/badge/Cisco-CCNA-blue?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA" />
   </a>
-  <a href="https://www.credly.com/go/gCBQMH6avxXnyE4dtHZYFQ">
+  <a href="https://www.credly.com/go/UvmAfR2IrAlgym5OSCPFAg">
     <img src="https://img.shields.io/badge/CompTIA-CySA%2B-red?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA CySA+" />
   </a>
 </p>
+
+ 
 ## 🛡️ Core Skills
 
 - **Cybersecurity:** Security monitoring fundamentals, vulnerability assessment, access control, secure coding
