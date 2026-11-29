@@ -83,18 +83,69 @@
 ---
 
 
+## 🛡️ Technical Skills
 
-## 🛡️ Core Skills
+### 🔐 Cybersecurity & Application Security
 
-- **Cybersecurity:** Security monitoring fundamentals, vulnerability assessment, access control, secure coding
-- **Application Security:** OWASP security principles, authentication, authorization, RBAC, data protection
-- **Networking:** TCP/IP, routing, switching, network troubleshooting
-- **Backend:** Python, Django, Django REST Framework
-- **Frontend:** React, TypeScript, JavaScript
-- **Databases:** PostgreSQL, SQL
-- **DevSecOps:** Docker, Git, CI/CD, automated testing, security scanning
+<p>
+  <img src="https://img.shields.io/badge/Security_Monitoring-0B1220?style=for-the-badge&logo=securityscorecard&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Vulnerability_Assessment-0B1220?style=for-the-badge&logo=owasp&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/OWASP-0B1220?style=for-the-badge&logo=owasp&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Access_Control-0B1220?style=for-the-badge&logo=auth0&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Secure_Coding-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" />
+</p>
 
-## 🚀 Featured Projects
+- Authentication, authorization and Role-Based Access Control (RBAC)
+- Security principles and data protection
+
+### 🌐 Networking
+
+<p>
+  <img src="https://img.shields.io/badge/TCP%2FIP-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Routing-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Switching-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Network_Troubleshooting-0B1220?style=for-the-badge&logo=wireshark&logoColor=22D3EE" />
+</p>
+
+### 💻 Backend Development
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Django-0B1220?style=for-the-badge&logo=django&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/DRF-0B1220?style=for-the-badge&logo=django&logoColor=22D3EE" />
+</p>
+
+### ⚛️ Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=22D3EE" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=databricks&logoColor=22D3EE" />
+</p>
+
+### ⚙️ DevSecOps & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/CI%2FCD-0B1220?style=for-the-badge&logo=githubactions&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/ClamAV-0B1220?style=for-the-badge&logo=linux&logoColor=22D3EE" />
+</p>
+
+- Automated testing
+- API documentation
+- Security scanning
+
+---
+
 
 ### 1. Secure HR Platform
 
