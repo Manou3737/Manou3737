@@ -16,7 +16,29 @@ I build secure applications and explore practical cybersecurity techniques, with
     <img src="https://img.shields.io/badge/CompTIA-CySA%2B-red?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA CySA+" />
   </a>
 </p>
+## 🏆 Additional Certifications & Training
 
+### Cybersecurity
+- Junior Cybersecurity Analyst Career Path — Cisco
+- Cyber Threat Management — Cisco
+- Network Defense — Cisco
+- Endpoint Security — Cisco
+- Introduction to Cybersecurity — Cisco
+
+### Networking
+- Networking Devices and Initial Configuration — Cisco
+- Networking Basics — Cisco
+
+### Programming
+- C++ Essentials 1 — Cisco
+
+### IT Support & Technical Communication
+- IT Customer Support Basics — Cisco
+- English for IT 2 — Cisco
+
+---
+
+**Verified credentials:** [View my Credly profile](https://www.credly.com/users/manoucheka-plaisimond/badges/credly)
  
 ## 🛡️ Core Skills
 
