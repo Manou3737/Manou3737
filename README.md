@@ -201,3 +201,16 @@ A Python/Django REST API project focused on backend engineering, API design, and
 
 ---
 
+
+## 🎯 Professional Interests
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cybersecurity_Analysis-0B1220?style=for-the-badge&logo=hackthebox&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Application_Security-0B1220?style=for-the-badge&logo=owasp&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/SOC_Operations-0B1220?style=for-the-badge&logo=splunk&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Network_Security-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/DevSecOps-0B1220?style=for-the-badge&logo=docker&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Secure_Development-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" />
+</p>
+
+---
