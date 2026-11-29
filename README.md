@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="./profile-banner.png.png" alt="Manoucheka Plaisimond - Professional Profile Banner" width="100%">
 </p>
 
@@ -9,6 +9,7 @@
 Cybersecurity-focused developer with a background in electronics engineering, networking, and software development.
 
 I build secure applications and explore practical cybersecurity techniques, with a focus on application security, access control, vulnerability management, and secure infrastructure.
+
 ## 🎓 Certifications
 
 <p>
@@ -19,6 +20,7 @@ I build secure applications and explore practical cybersecurity techniques, with
     <img src="https://img.shields.io/badge/CompTIA-CySA%2B-red?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA CySA+" />
   </a>
 </p>
+
 ## 🏆 Additional Certifications & Training
 
 ### Cybersecurity
@@ -35,14 +37,11 @@ I build secure applications and explore practical cybersecurity techniques, with
 ### Programming
 - C++ Essentials 1 — Cisco
 
-### IT Support & Technical Communication
+### IT Support
 - IT Customer Support Basics — Cisco
-- English for IT 2 — Cisco
-
----
 
 **Verified credentials:** [View my Credly profile](https://www.credly.com/users/manoucheka-plaisimond/badges/credly)
- 
+
 ## 🛡️ Core Skills
 
 - **Cybersecurity:** Security monitoring fundamentals, vulnerability assessment, access control, secure coding
