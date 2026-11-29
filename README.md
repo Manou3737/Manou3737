@@ -1,27 +1,31 @@
 
 <p align="center">
-
-# Hi, I'm Manoucheka PLAISIMOND 👋
-
-### Junior Cybersecurity Analyst | Application Security | Networking
-
-**Building Secure Applications. Protecting Digital Infrastructure.**
-
-Cybersecurity-focused developer with a background in electronics engineering, networking, and software development.
-
-I build secure applications and explore practical cybersecurity techniques, with a focus on application security, access control, vulnerability management, and secure infrastructure.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Cybersecurity-0B1220?style=for-the-badge&logo=hackthebox&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Application_Security-0B1220?style=for-the-badge&logo=owasp&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Networking-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" />
-  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE" />
+  <img src="./profile-banner.png" alt="Manoucheka Plaisimond - Professional Profile Banner" width="100%">
 </p>
 
+<h1 align="center">Hi, I'm Manoucheka PLAISIMOND 👋</h1>
+
+<h3 align="center">Junior Cybersecurity Analyst | Application Security | Networking</h3>
+
+<p align="center">
+  <strong>Building Secure Applications. Protecting Digital Infrastructure.</strong>
+</p>
+
+<p align="center">
+  Cybersecurity-focused developer with a background in electronics engineering, networking, and software development.
+  <br>
+  I build secure applications and explore practical cybersecurity techniques, with a focus on application security, access control, vulnerability management, and secure infrastructure.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cybersecurity-0B1220?style=for-the-badge&logo=hackthebox&logoColor=22D3EE" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Application_Security-0B1220?style=for-the-badge&logo=owasp&logoColor=22D3EE" alt="Application Security" />
+  <img src="https://img.shields.io/badge/Networking-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" alt="Networking" />
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python" />
 </p>
 
 ---
-  
+
 
 ## 🎓 Certifications
 
