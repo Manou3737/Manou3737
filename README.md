@@ -26,17 +26,26 @@
 
 ---
 
+## 🎓 Professional Certifications
 
-## 🎓 Certifications
-
-<p align="left">
+<p align="center">
   <a href="https://www.credly.com/go/gCBQMH6avxXnyE4dtHZYFQ">
-    <img src="https://img.shields.io/badge/Cisco-CCNA-blue?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA" />
+    <img src="https://img.shields.io/badge/CISCO-CCNA-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" alt="Cisco CCNA" />
   </a>
+  &nbsp;
   <a href="https://www.credly.com/go/UvmAfR2IrAlgym5OSCPFAg">
-    <img src="https://img.shields.io/badge/CompTIA-CySA%2B-red?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA CySA+" />
+    <img src="https://img.shields.io/badge/CompTIA-CySA%2B-0B1220?style=for-the-badge&logo=comptia&logoColor=22D3EE" alt="CompTIA CySA+" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://www.credly.com/users/manoucheka-plaisimond/badges/credly">
+    <img src="https://img.shields.io/badge/VERIFY-My_Credentials-0B1220?style=for-the-badge&logo=credly&logoColor=22D3EE" alt="Verify my credentials on Credly" />
+  </a>
+</p>
+
+---
+
 
 ## 🏆 Additional Certifications & Training
 
