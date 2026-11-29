@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="./profile-banner.png.png" alt="Manoucheka Plaisimond - Professional Profile Banner" width="100%">
+  <img src="./profile-banner.png" alt="Manoucheka Plaisimond - Professional Profile Banner" width="100%">
 </p>
 
 # Hi, I'm Manoucheka PLAISIMOND 👋
