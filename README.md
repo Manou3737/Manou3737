@@ -146,37 +146,58 @@
 
 ---
 
+## 🚀 Featured Projects
 
-### 1. Secure HR Platform
+### 🔐 01. Secure HR Platform
 
-A full-stack HR management platform designed with security and data protection as core requirements.
+**A Security-Focused Full-Stack HR Management Platform**
 
-**Technical highlights:**
-- Django REST Framework backend and React/TypeScript frontend
-- JWT authentication and role-based access control
+A full-stack HR management platform designed with security, access control, and data protection as core requirements.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Django_REST-0B1220?style=for-the-badge&logo=django&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=22D3EE" />
+</p>
+
+**Security & Technical Highlights**
+
+- JWT authentication with secure HttpOnly refresh-token cookies
+- Role-Based Access Control (RBAC)
 - Department-level data isolation
 - Encrypted bank account information
 - Secure HR document lifecycle and antivirus scanning with ClamAV
 - Recruitment and employee onboarding workflows
-- Security-focused tests and API documentation
+- Automated security-focused testing
+- REST API documentation
 
-Repository: [secure-hr-platform](https://github.com/Manou3737/secure-hr-platform)
+**Repository:** [Secure HR Platform](https://github.com/Manou3737/secure-hr-platform)
 
-### 2. Profiles REST API
+---
 
-A Python/Django REST API project focused on backend development, API design, and security-oriented engineering.
+### ⚙️ 02. Profiles REST API
 
-Repository: [profiles-rest-api](https://github.com/Manou3737/profiles-rest-api)
+**Python & Django REST API Development**
 
-## 🎯 Professional Interests
+A Python/Django REST API project focused on backend engineering, API design, and security-oriented development.
 
-- Cybersecurity Analysis
-- Application Security (AppSec)
-- Security Operations (SOC)
-- Network Security
-- DevSecOps
-- Secure Full-Stack Development
+<p>
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Django-0B1220?style=for-the-badge&logo=django&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/REST_API-0B1220?style=for-the-badge&logo=fastapi&logoColor=22D3EE" />
+</p>
 
-## 📫 Connect With Me
+**Technical Focus**
 
-- GitHub: [@Manou3737](https://github.com/Manou3737)
+- Backend development
+- REST API architecture
+- Data management
+- Security-oriented engineering
+
+**Repository:** [Profiles REST API](https://github.com/Manou3737/profiles-rest-api)
+
+---
+
