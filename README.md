@@ -46,27 +46,43 @@
 
 ---
 
-
 ## 🏆 Additional Certifications & Training
 
-### Cybersecurity
+<p align="center">
+  <img src="https://img.shields.io/badge/CISCO-Cybersecurity_Training-0B1220?style=for-the-badge&logo=cisco&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/CONTINUOUS-Technical_Learning-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" />
+</p>
+
+### 🛡️ Cybersecurity
+
 - Junior Cybersecurity Analyst Career Path — Cisco
 - Cyber Threat Management — Cisco
 - Network Defense — Cisco
 - Endpoint Security — Cisco
 - Introduction to Cybersecurity — Cisco
 
-### Networking
+### 🌐 Networking
+
 - Networking Devices and Initial Configuration — Cisco
 - Networking Basics — Cisco
 
-### Programming
+### 💻 Programming
+
 - C++ Essentials 1 — Cisco
 
-### IT Support
+### 🔧 IT Support
+
 - IT Customer Support Basics — Cisco
 
-**Verified credentials:** [View my Credly profile](https://www.credly.com/users/manoucheka-plaisimond/badges/credly)
+<p align="center">
+  <a href="https://www.credly.com/users/manoucheka-plaisimond/badges/credly">
+    <img src="https://img.shields.io/badge/CREDLY-View_All_Credentials-0B1220?style=for-the-badge&logo=credly&logoColor=22D3EE" alt="View all Credly credentials" />
+  </a>
+</p>
+
+---
+
+
 
 ## 🛡️ Core Skills
 
