@@ -214,3 +214,8 @@ A Python/Django REST API project focused on backend engineering, API design, and
 </p>
 
 ---
+## 🤝 Connect With Me
+
+- **GitHub:** [Manou3737](https://github.com/Manou3737)
+- **LinkedIn:** [Manoucheka PLAISIMOND](https://www.linkedin.com/in/manoucheka-plaisimond-1265b8287/)
+- **Credly:** [View Verified Certifications](https://www.credly.com/users/manoucheka-plaisimond/badges/credly)
