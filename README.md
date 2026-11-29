@@ -12,7 +12,7 @@ I build secure applications and explore practical cybersecurity techniques, with
 
 ## 🎓 Certifications
 
-<p>
+<p align="left">
   <a href="https://www.credly.com/go/gCBQMH6avxXnyE4dtHZYFQ">
     <img src="https://img.shields.io/badge/Cisco-CCNA-blue?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA" />
   </a>
